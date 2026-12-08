@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biodata | Juan Bagas Geraldo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-50 text-slate-800 font-sans antialiased dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-stone-200 dark:bg-slate-800/90 dark:border-slate-700">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold tracking-tight">The<span class="text-teal-600">.</span>Story Of Me</a>
+      <button id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false"
+        class="lg:hidden p-2 rounded-lg border border-stone-300 dark:border-slate-600 hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav aria-label="Navigasi utama" id="menu" class="hidden lg:block absolute lg:static top-full left-0 w-full lg:w-auto bg-white dark:bg-slate-800 lg:bg-transparent border-b lg:border-0 border-stone-200 dark:border-slate-700">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 p-4 lg:p-0 text-sm font-semibold">
+          <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Home</a></li>
+          <li><a href="biodata.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-teal-600 text-white">Biodata</a></li>
+          <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Portfolio</a></li>
+          <li><a href="grade.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Grade</a></li>
+          <li><a href="registration.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Registrasi</a></li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Contact</a></li>
+          <li><a href="myHoliday.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">My Holiday</a></li>
+          <li><button id="themeBtn" type="button" class="w-full lg:w-auto text-left px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Mode gelap</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <h1 class="text-3xl sm:text-4xl font-bold">Tentang Saya</h1>
+
+    <div class="mt-8 grid gap-8 lg:grid-cols-3">
+      <aside class="lg:col-span-1">
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6 text-center lg:sticky lg:top-24">
+          <img src="Foto\Profil.jpg" alt="Foto terbaru Juan Bagas Geraldo" class="mx-auto w-40 h-40 object-cover rounded-full ring-4 ring-teal-600/30 bg-stone-200 dark:bg-slate-700">
+          <h2 class="mt-4 text-xl font-bold">Juan Bagas Geraldo</h2>
+          <p class="text-slate-600 dark:text-slate-300">Mahasiswa Universitas Advent Indonesia</p>
+          <dl class="mt-4 text-left text-sm space-y-2">
+            <div class="flex justify-between gap-4"><dt class="font-semibold">Program Studi</dt><dd>Fakultas Teknologi Informasi</dd></div>
+            <div class="flex justify-between gap-4"><dt class="font-semibold">Kota</dt><dd>Bandung Barat</dd></div>
+            <div class="flex justify-between gap-4"><dt class="font-semibold">Email</dt><dd>2481013@unai.edu</dd></div>
+          </dl>
+          <a href="assets/cv.pdf" download class="mt-5 block px-4 py-2 rounded-lg bg-teal-600 text-white font-semibold hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 transition">Unduh CV</a>
+          <div class="mt-3 flex justify-center gap-4 text-sm font-semibold">
+            <a href="https://github.com/username" target="_blank" rel="noopener" class="text-teal-700 dark:text-teal-400 hover:underline">GitHub</a>
+            <a href="https://linkedin.com/in/username" target="_blank" rel="noopener" class="text-teal-700 dark:text-teal-400 hover:underline">LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="lg:col-span-2 space-y-6">
+        <section class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6" aria-labelledby="diri">
+          <h2 id="diri" class="text-xl font-bold">Siapa saya</h2>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Saya Juan Bagas Geraldo, mahasiswa [program studi] semester [..] di Universitas Advent Indonesia. Saya tertarik pada pengembangan web dan terbiasa membangun halaman responsif dengan HTML, CSS, JavaScript, dan Tailwind CSS. Saya mengutamakan kerja tim, disiplin, dan kemauan belajar, serta ingin berkarier di bidang teknologi informasi.</p>
+        </section>
+
+        <section class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6" aria-labelledby="edu">
+          <h2 id="edu" class="text-xl font-bold">Pendidikan</h2>
+          <ol class="mt-4 space-y-4 border-l-2 border-teal-600/40 pl-5">
+            <li>
+              <p class="font-semibold">Universitas Advent Indonesia</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300">Fakultas Teknologi Informasi, Mahasiswa Aktif Angkatan 2024</p>
+            </li>
+            <li>
+              <p class="font-semibold">SMK Cengkareng 1</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300">Teknik Komputer dan Jaringan, 2024</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="grid gap-6 sm:grid-cols-2" aria-label="Kemampuan">
+          <div class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6">
+            <h2 class="text-xl font-bold">Kemampuan teknis</h2>
+            <ul class="mt-3 flex flex-wrap gap-2 text-sm">
+              <li class="px-3 py-1 rounded-full bg-teal-100 text-teal-800">HTML</li>
+              <li class="px-3 py-1 rounded-full bg-teal-100 text-teal-800">CSS</li>
+              <li class="px-3 py-1 rounded-full bg-teal-100 text-teal-800">JavaScript</li>
+              <li class="px-3 py-1 rounded-full bg-teal-100 text-teal-800">MySQL</li>
+              <li class="px-3 py-1 rounded-full bg-teal-100 text-teal-800">GitHub</li>
+            </ul>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6">
+            <h2 class="text-xl font-bold">Kemampuan non-teknis</h2>
+            <ul class="mt-3 flex flex-wrap gap-2 text-sm">
+              <li class="px-3 py-1 rounded-full bg-amber-100 text-amber-800">Kerja tim</li>
+              <li class="px-3 py-1 rounded-full bg-amber-100 text-amber-800">Komunikasi</li>
+              <li class="px-3 py-1 rounded-full bg-amber-100 text-amber-800">Manajemen waktu</li>
+              <li class="px-3 py-1 rounded-full bg-amber-100 text-amber-800">Bersosialisasi</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6" aria-labelledby="minat">
+          <h2 id="minat" class="text-xl font-bold">Minat dan cita-cita</h2>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Saya berminat pada Jaringan Terutama Mengenai, Router, dan teknologi yang membantu orang sehari-hari. Cita-cita saya menjadi Network Engineer yang dapat bermanfaat bagi masyarakat.</p>
+        </section>
+
+        <section class="bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm p-6" aria-labelledby="extra">
+          <h2 id="extra" class="text-xl font-bold">Organisasi, sertifikat, dan prestasi</h2>
+          <ul class="mt-3 list-disc pl-5 space-y-1 text-slate-600 dark:text-slate-300">
+            <li>Saya adalah anggota organisasi Prayer circle dan juga Anggota Pemuda Advent Di gereja saya</li>
+            <li>Sertifikasi yang pernah saya dapatkan yaitu: Sertifikasi uji kompetensi Jaringan Komputer pada waktu SMK, Bukan cuman itu saja saya pernah mengikuti Sertifikasi mengenai AMD RYZEN di kampus saya.</li>
+            <li>Saya pernah mengikuti Lomba Futsal dan meraih juara kedua</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col sm:flex-row gap-2 justify-between text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; 2026 Juan Bagas Geraldo. Universitas Advent Indonesia.</p>
+      <p>Final Project Pemrograman Web I</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

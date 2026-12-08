@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Juan Bagas Geraldo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-50 text-slate-800 font-sans antialiased dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-stone-200 dark:bg-slate-800/90 dark:border-slate-700">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold tracking-tight">The<span class="text-teal-600">.</span>Story Of Me</a>
+      <button id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false"
+        class="lg:hidden p-2 rounded-lg border border-stone-300 dark:border-slate-600 hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav aria-label="Navigasi utama" id="menu" class="hidden lg:block absolute lg:static top-full left-0 w-full lg:w-auto bg-white dark:bg-slate-800 lg:bg-transparent border-b lg:border-0 border-stone-200 dark:border-slate-700">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 p-4 lg:p-0 text-sm font-semibold">
+          <li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-teal-600 text-white">Home</a></li>
+          <li><a href="biodata.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Biodata</a></li>
+          <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Portfolio</a></li>
+          <li><a href="grade.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Grade</a></li>
+          <li><a href="registration.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Registrasi</a></li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Contact</a></li>
+          <li><a href="myHoliday.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">My Holiday</a></li>
+          <li><button id="themeBtn" type="button" class="w-full lg:w-auto text-left px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Mode gelap</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-teal-700 dark:text-teal-400 font-semibold">Halo, saya</p>
+        <h1 class="mt-2 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">Juan Bagas Geraldo</h1>
+        <p class="mt-3 text-xl font-semibold text-slate-600 dark:text-slate-300">Mahasiswa dan calon Web Developer</p>
+        <p class="mt-4 max-w-prose text-slate-600 dark:text-slate-300">
+          Saya suka mengubah ide menjadi halaman web yang rapi dan mudah dipakai. Situs ini merangkum perjalanan belajar saya, proyek yang pernah dibuat, dan beberapa aplikasi kecil yang bisa Anda coba langsung.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="portfolio.html" class="px-5 py-3 rounded-lg bg-teal-600 text-white font-semibold hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 transition">Lihat Portofolio</a>
+          <a href="biodata.html" class="px-5 py-3 rounded-lg border border-stone-300 dark:border-slate-600 font-semibold hover:bg-stone-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Kenali Saya</a>
+          <a href="contact.html" class="px-5 py-3 rounded-lg font-semibold text-teal-700 dark:text-teal-400 hover:underline focus:outline-none focus:ring-2 focus:ring-teal-500">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="order-first md:order-last flex justify-center">
+        <img src="Foto\Profil.jpg" alt="Foto Juan Bagas Geraldo" class="w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 object-cover rounded-3xl shadow-xl ring-4 ring-teal-600/30 bg-stone-200 dark:bg-slate-700">
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4" aria-labelledby="fokus">
+      <h2 id="fokus" class="text-2xl font-bold">Fokus saya</h2>
+      <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="p-5 bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm hover:shadow-lg transition">
+          <h3 class="font-bold text-lg">Pengembangan Web</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">HTML5, CSS3, JavaScript, dan Tailwind CSS untuk halaman yang responsif.</p>
+        </article>
+        <article class="p-5 bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm hover:shadow-lg transition">
+          <h3 class="font-bold text-lg">Logika dan Pemrograman</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Menyusun solusi langkah demi langkah, dari validasi form sampai perhitungan nilai.</p>
+        </article>
+        <article class="p-5 bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm hover:shadow-lg transition sm:col-span-2 lg:col-span-1">
+          <h3 class="font-bold text-lg">Terus Belajar</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Tertarik pada UI/UX, basis data, dan pengembangan aplikasi yang bermanfaat.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 mt-12" aria-labelledby="jelajah">
+      <h2 id="jelajah" class="text-2xl font-bold">Coba langsung</h2>
+      <div class="mt-5 grid gap-4 sm:grid-cols-2">
+        <a href="grade.html" class="block p-5 rounded-2xl bg-teal-600 text-white hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 transition">
+          <h3 class="font-bold text-lg">Kalkulator Nilai</h3>
+          <p class="mt-1 text-sm text-teal-50">Hitung rata-rata tugas dan lihat nilai huruf standar UNAI.</p>
+        </a>
+        <a href="registration.html" class="block p-5 rounded-2xl bg-slate-800 text-white dark:bg-slate-700 hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 transition">
+          <h3 class="font-bold text-lg">Formulir Pendaftaran</h3>
+          <p class="mt-1 text-sm text-slate-200">Demo validasi form dengan JavaScript.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col sm:flex-row gap-2 justify-between text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; 2026 Juan Bagas Geraldo. Universitas Advent Indonesia.</p>
+      <p>Final Project Pemrograman Web I</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
+ 

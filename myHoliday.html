@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Holiday | Juan Bagas Geraldo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-50 text-slate-800 font-sans antialiased dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-stone-200 dark:bg-slate-800/90 dark:border-slate-700">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold tracking-tight">The<span class="text-teal-600">.</span>Story Of Me</a>
+      <button id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false"
+        class="lg:hidden p-2 rounded-lg border border-stone-300 dark:border-slate-600 hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav aria-label="Navigasi utama" id="menu" class="hidden lg:block absolute lg:static top-full left-0 w-full lg:w-auto bg-white dark:bg-slate-800 lg:bg-transparent border-b lg:border-0 border-stone-200 dark:border-slate-700">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 p-4 lg:p-0 text-sm font-semibold">
+          <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Home</a></li>
+          <li><a href="biodata.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Biodata</a></li>
+          <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Portfolio</a></li>
+          <li><a href="grade.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Grade</a></li>
+          <li><a href="registration.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Registrasi</a></li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Contact</a></li>
+          <li><a href="myHoliday.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-teal-600 text-white">My Holiday</a></li>
+          <li><button id="themeBtn" type="button" class="w-full lg:w-auto text-left px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Mode gelap</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <h1 class="text-3xl sm:text-4xl font-bold">My Holiday</h1>
+    <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">Cerita dan foto dari liburan yang paling berkesan buat saya. Ganti isi kartu di bawah dengan liburan Anda sendiri.</p>
+
+    <section class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" aria-label="Daftar liburan">
+      <article class="flex flex-col overflow-hidden hover:shadow-lg transition bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm">
+        <img src="Foto/Sunrise-pantai.jpeg" alt="Pemandangan pantai saat matahari terbenam" class="w-full aspect-video object-cover bg-stone-200 dark:bg-slate-700">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-semibold px-2 py-1 rounded bg-amber-100 text-amber-800">Pantai</span>
+          <h2 class="mt-3 text-xl font-bold">Pantai Kuta</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Bulan mei pada Tahun 2023</p>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Pada saat sore hari saya sedang berlibur, bersama keluarga saya, dan pada saat itu saya mendapatkan moment indah pada saya duduk di pasir.</p>
+        </div>
+      </article>
+      <article class="flex flex-col overflow-hidden hover:shadow-lg transition bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm">
+        <img src="Foto/selesai-lari-sore.jpeg" alt="Foto Miror selesai lari sore" class="w-full aspect-video object-cover bg-stone-200 dark:bg-slate-700">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-semibold px-2 py-1 rounded bg-amber-100 text-amber-800">Gunung</span>
+          <h2 class="mt-3 text-xl font-bold">Miror selesai lari sore</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400">lari sore </p>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Saya dan teman-teman saya pada sore itu baru saja selesai berlari sore dilapangan unai yang sangat sejuk.</p>
+        </div>
+      </article>
+      <article class="flex flex-col overflow-hidden hover:shadow-lg transition bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm">
+        <img src="Foto/Senja-ring-basket.jpg" alt="Suasana senja di sekitar lapangan basket" class="w-full aspect-video object-cover bg-stone-200 dark:bg-slate-700">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-semibold px-2 py-1 rounded bg-amber-100 text-amber-800">Kota</span>
+          <h2 class="mt-3 text-xl font-bold">Ring Basket</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Pemandangan senja di sekitar lapangan basket</p>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Waktu saat sabat pada tanggal 25 Oktober 2025, saya berkeliling di sore kebetulan sekali pemandangan pada saat sore itu indah yang membuat saya mengambil foto pemandangan tersebut.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="mt-10 p-6 bg-white dark:bg-slate-800 rounded-2xl border border-stone-200 dark:border-slate-700 shadow-sm" aria-labelledby="pelajaran">
+      <h2 id="pelajaran" class="text-xl font-bold">Yang saya pelajari dari liburan</h2>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Dari ketiga foto itu mengajarkan saya mengenai pentingnya menikmati momen-momen indah dalam kehidupan sehari-hari.</p>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col sm:flex-row gap-2 justify-between text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; 2026 Juan Bagas Geraldo. Universitas Advent Indonesia.</p>
+      <p>Final Project Pemrograman Web I</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

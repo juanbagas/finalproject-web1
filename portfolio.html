@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Juan Bagas Geraldo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-50 text-slate-800 font-sans antialiased dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-stone-200 dark:bg-slate-800/90 dark:border-slate-700">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold tracking-tight">The<span class="text-teal-600">.</span>Story Of Me</a>
+      <button id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false"
+        class="lg:hidden p-2 rounded-lg border border-stone-300 dark:border-slate-600 hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav aria-label="Navigasi utama" id="menu" class="hidden lg:block absolute lg:static top-full left-0 w-full lg:w-auto bg-white dark:bg-slate-800 lg:bg-transparent border-b lg:border-0 border-stone-200 dark:border-slate-700">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 p-4 lg:p-0 text-sm font-semibold">
+          <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Home</a></li>
+          <li><a href="biodata.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Biodata</a></li>
+          <li><a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-teal-600 text-white">Portfolio</a></li>
+          <li><a href="grade.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Grade</a></li>
+          <li><a href="registration.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Registrasi</a></li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Contact</a></li>
+          <li><a href="myHoliday.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">My Holiday</a></li>
+          <li><button id="themeBtn" type="button" class="w-full lg:w-auto text-left px-3 py-2 rounded-lg hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 transition">Mode gelap</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <h1 class="text-3xl sm:text-4xl font-bold">Portofolio Proyek</h1>
+    <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">Proyek nyata yang pernah saya kerjakan selama kuliah. Setiap kartu memuat tangkapan layar, deskripsi, teknologi, dan peran saya.</p>
+
+    <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Filter proyek">
+      <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-teal-600 text-white focus:outline-none focus:ring-2 focus:ring-teal-500">Semua</button>
+      <button data-filter="Individu" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-stone-300 dark:border-slate-600 hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500">Individu</button>
+      <button data-filter="Kelompok" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-stone-300 dark:border-slate-600 hover:bg-stone-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500">Kelompok</button>
+    </div>
+
+    <!-- GANTI isi tiap kartu dengan proyek asli Anda. Taruh screenshot di assets/images/ -->
+    <section id="grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" aria-label="Daftar proyek">
+
+      <article data-type="Individu" class="flex flex-col bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-stone-200 dark:border-slate-700 overflow-hidden hover:shadow-lg transition">
+        <img src="Foto/Website-Aboutme.png" alt="Tangkapan layar halaman Biodata dengan foto profil dan daftar data diri" class="w-full aspect-video object-cover bg-stone-200 dark:bg-slate-700">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-semibold px-2 py-1 rounded bg-teal-100 text-teal-800">Individu</span>
+          <h2 class="mt-3 text-xl font-bold">Website Biodata Pribadi</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Situs multi-halaman berisi biodata, kontak, dan cerita liburan. Tujuannya melatih struktur HTML dan penataan CSS dasar.</p>
+          <dl class="mt-3 text-sm space-y-1">
+            <div><dt class="inline font-semibold">Teknologi:</dt> <dd class="inline">HTML5, CSS3</dd></div>
+            <div><dt class="inline font-semibold">Kontribusi:</dt> <dd class="inline">Mengerjakan seluruh desain, kode, dan konten sendiri.</dd></div>
+          </dl>
+          <a href="https://github.com/username/repo-biodata" target="_blank" rel="noopener" class="mt-auto pt-4 text-teal-700 dark:text-teal-400 font-semibold hover:underline focus:outline-none focus:ring-2 focus:ring-teal-500 rounded">Lihat di GitHub</a>
+        </div>
+      </article>
+
+      <article data-type="Individu" class="flex flex-col bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-stone-200 dark:border-slate-700 overflow-hidden hover:shadow-lg transition">
+        <img src="Foto/Grade-mahasiswa.png" alt="Tangkapan layar kalkulator nilai dengan hasil rata-rata dan nilai huruf" class="w-full aspect-video object-cover bg-stone-200 dark:bg-slate-700">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-semibold px-2 py-1 rounded bg-teal-100 text-teal-800">Individu</span>
+          <h2 class="mt-3 text-xl font-bold">Sistem Manajemen Nilai</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Aplikasi untuk menghitung rata-rata tiga tugas dan mengubahnya ke nilai huruf sesuai standar UNAI.</p>
+          <dl class="mt-3 text-sm space-y-1">
+            <div><dt class="inline font-semibold">Teknologi:</dt> <dd class="inline">HTML5, JavaScript, Tailwind CSS</dd></div>
+            <div><dt class="inline font-semibold">Kontribusi:</dt> <dd class="inline">Menulis logika perhitungan, validasi, dan riwayat.</dd></div>
+          </dl>
+          <a href="grade.html" class="mt-auto pt-4 text-teal-700 dark:text-teal-400 font-semibold hover:underline focus:outline-none focus:ring-2 focus:ring-teal-500 rounded">Coba demo</a>
+        </div>
+      </article>
+
+      <article data-type="Kelompok" class="flex flex-col bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-stone-200 dark:border-slate-700 overflow-hidden hover:shadow-lg transition">
+        <img src="Foto/grade-nilai.jpg" alt="Tangkapan layar aplikasi sistem informasi dengan tabel data" class="w-full aspect-video object-cover bg-stone-200 dark:bg-slate-700">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-semibold px-2 py-1 rounded bg-amber-100 text-amber-800">Individu</span>
+          <h2 class="mt-3 text-xl font-bold">Project Nilai grade</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Project ini adalah tugas individual saya,kesulitan dalam mengerjakannya sangat lah lumayan susah tapi saya tetap berusaha untuk membuat codingan tersebut berfungsi dengan bagus.</p>
+          <a href="#" class="mt-auto pt-4 text-teal-700 dark:text-teal-400 font-semibold hover:underline focus:outline-none focus:ring-2 focus:ring-teal-500 rounded">Dokumentasi proyek</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <script src="assets/js/portfolio.js"></script>
+
+  <footer class="border-t border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col sm:flex-row gap-2 justify-between text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; 2026 Juan Bagas Geraldo. Universitas Advent Indonesia.</p>
+      <p>Final Project Pemrograman Web I</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
